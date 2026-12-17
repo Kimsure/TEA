@@ -1,0 +1,8 @@
+worklog/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+.env
+
+*.[pP][dD][fF]

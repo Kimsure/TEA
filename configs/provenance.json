@@ -1,0 +1,110 @@
+{
+  "acdc_selection_to_acdc41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_acdc41/updated_eval/cfg_acdc_41.py",
+    "historical_mIoU": 53.17,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "acdc_selection_to_bdd19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_bdd19/updated_eval/cfg_bdd_cs19.py",
+    "historical_mIoU": 47.23,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "acdc_selection_to_bdd41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_bdd41/updated_eval/cfg_bdd_41.py",
+    "historical_mIoU": 55.65,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "acdc_selection_to_mapi19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_mapi19/updated_eval/cfg_mapi_cs19.py",
+    "historical_mIoU": 55.24,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "acdc_selection_to_mapi30": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_mapi30/updated_eval/cfg_mapi30.py",
+    "historical_mIoU": 45.02,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "acdc_selection_to_roadwork10": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/acdc_selection_to_roadwork10/updated_eval/cfg_roadwork10.py",
+    "historical_mIoU": 35.16,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_acdc19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_acdc19/updated_eval/cfg_acdc_cs19.py",
+    "historical_mIoU": 49.6,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_acdc41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_acdc41/updated_eval/cfg_acdc_41.py",
+    "historical_mIoU": 53.25,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_bdd41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_bdd41/updated_eval/cfg_bdd_41.py",
+    "historical_mIoU": 55.65,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_mapi19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_mapi19/updated_eval/cfg_mapi_cs19.py",
+    "historical_mIoU": 55.14,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_mapi30": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_mapi30/updated_eval/cfg_mapi30.py",
+    "historical_mIoU": 44.91,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "bdd_selection_to_roadwork10": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/bdd_selection_to_roadwork10/updated_eval/cfg_roadwork10.py",
+    "historical_mIoU": 34.98,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_acdc19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_acdc19/updated_eval/cfg_acdc_cs19.py",
+    "historical_mIoU": 48.84,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_acdc41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_acdc41/updated_eval/cfg_acdc_41.py",
+    "historical_mIoU": 53.26,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_bdd19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_bdd19/updated_eval/cfg_bdd_cs19.py",
+    "historical_mIoU": 46.64,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_bdd41": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_bdd41/updated_eval/cfg_bdd_41.py",
+    "historical_mIoU": 55.62,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_mapi19": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_mapi19/updated_eval/cfg_mapi_cs19.py",
+    "historical_mIoU": 54.16,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  },
+  "mapi30_selection_to_roadwork10": {
+    "source_config": "worklog/cross_dataset_fixed_templates_20260717_1124/mapi30_selection_to_roadwork10/updated_eval/cfg_roadwork10.py",
+    "historical_mIoU": 35.4,
+    "template_agg": "mean",
+    "alias_agg": "logsumexp"
+  }
+}
