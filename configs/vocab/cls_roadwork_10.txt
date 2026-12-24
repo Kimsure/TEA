@@ -1,0 +1,10 @@
+road, roadway
+sidewalk
+barrier
+police vehicle
+work vehicle
+police officer
+worker, person, people, human, child, women, man, crowd, girl, boy, lady, gentleman
+cone
+arrow board
+ttc sign

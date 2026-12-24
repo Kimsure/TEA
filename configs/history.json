@@ -1,0 +1,107 @@
+{
+  "acdc_selection_to_acdc19": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 50.04,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_acdc41": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 53.07,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_bdd19": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 47.12,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_bdd41": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 55.51,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_mapi19": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 54.72,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_mapi30": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 44.61,
+    "template_agg": "adaptive"
+  },
+  "acdc_selection_to_roadwork10": {
+    "template_file": "prompts/best_acdc_19_41.py",
+    "historical_mIoU": 35.2,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_acdc19": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 49.02,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_acdc41": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 53.05,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_bdd19": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 47.07,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_bdd41": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 55.86,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_mapi19": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 54.83,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_mapi30": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 44.15,
+    "template_agg": "adaptive"
+  },
+  "bdd_selection_to_roadwork10": {
+    "template_file": "prompts/best_bdd_19_41.py",
+    "historical_mIoU": 34.63,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_acdc19": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 49.46,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_acdc41": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 53.18,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_bdd19": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 46.97,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_bdd41": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 55.48,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_mapi19": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 54.93,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_mapi30": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 44.79,
+    "template_agg": "adaptive"
+  },
+  "mapi30_selection_to_roadwork10": {
+    "template_file": "prompts/best_mapillary_19_30.py",
+    "historical_mIoU": 35.0,
+    "template_agg": "adaptive"
+  }
+}
